@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+# Local credentials
+zhihu_cookie.txt
+*.cookie
+*.cookies
+
+# Generated reports
+output/
